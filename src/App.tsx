@@ -11,7 +11,7 @@ import "./App.css";
 import { Toaster } from "./components/refine-ui/notification/toaster";
 import { useNotificationProvider } from "./components/refine-ui/notification/use-notification-provider";
 import { ThemeProvider } from "./components/refine-ui/theme/theme-provider";
-import { dataProvider } from "./providers/data";
+import { dataProvider } from "./providers/data.ts";
 import Dashboard from "@/pages/dashboard.tsx";
 import { Home, BookOpen } from "lucide-react";
 import { Layout } from "@/components/refine-ui/layout/layout.tsx";
@@ -42,6 +42,7 @@ function App() {
                   {
                       name: 'subject',
                       list: '/subjects',
+                      create: '/subjects/create',
                       meta: {label: 'Subjects', icon: <BookOpen />}
                   }
               ]}
